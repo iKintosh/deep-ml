@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:29:52.908Z",
+  "generated_at": "2026-12-15T23:36:14.373Z",
   "items": {
     "problem:1227": {
       "kind": "problem",
@@ -154,6 +154,19 @@
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-12-15T23:29:52.277Z",
       "last_pushed_at": "2026-12-15T23:29:52.277Z"
+    },
+    "problem:16": {
+      "kind": "problem",
+      "id": "16",
+      "title": "Feature Scaling Implementation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/16",
+      "path": "problems/0016-feature-scaling-implementation",
+      "first_solved_at": "2026-12-15T23:36:13.632Z",
+      "last_pushed_at": "2026-12-15T23:36:13.632Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
