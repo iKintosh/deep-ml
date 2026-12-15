@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 9 problems · 0 labs · 0 math · 2 intuition
+**12** solved · 9 problems · 0 labs · 1 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-11-21 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-15 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-11-16 | [solution](problems/1227-numerically-stable-softmax) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-12-15 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 
 ## Intuition
 
